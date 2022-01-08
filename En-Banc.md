@@ -14,7 +14,7 @@ The Sixth Circuit had an interesting take on this:
 
 > The dissenting opinion herein states that "no panel of this Court has the power or right to overrule the decision of another panel." The opinion concludes that "(t)he overruling should be a function of an en banc court, and not that of a single panel, unless a subsequent Supreme Court decision overrules the decision on which the panel relied." However, there is no rule in this Circuit which requires an en banc hearing to overrule a decision of a three-judge panel. Further, such requirement has not been followed in practice by this Court. _See_, _e. g._, _United States v. Bess_, 593 F.2d 749 (6th Cir. 1979); _Beasley v. United States_, 491 F.2d 687, 696 (6th Cir. 1974). Finally, the wisdom of such requirement is questionable. The existence of the machinery for an en banc hearing serves as a necessary and effective check on one panel's power to overrule another panel's decision. However, it would be a waste of judicial time and resources to automatically require an en banc hearing each and every time this Court overrules or modifies one of its previous decisions.
 
-_Speigner v. Jago_, 603 F.2d 1208, 1212 n.4 (6th Cir. 1979).
+_Speigner v. Jago_, [603 F.2d 1208](https://cite.case.law/f2d/603/1208/), 1212 n.4 (6th Cir. 1979).
 
 In sum, an _en banc_ decision has been overruled by a subsequent _en banc_ court.
 
