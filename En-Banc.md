@@ -11,3 +11,7 @@ The first case decided by the Eleventh Circuit, which was established after bein
 _Bonner v. City of Prichard_, [661 F.2d 1206](https://cite.case.law/f2d/661/1206/), 1209 (11th Cir. 1981) (en banc) (emphasis added).
 
 In sum, an _en banc_ decision has been overruled by a subsequent _en banc_ court.
+
+## Appendix - Additional _En Bancs_ Overruling _En Bancs_
+
+* _International Woodworkers of America v. Champion International Corp._, 790 F.2d 1174 (5th Cir. 1986) (en banc), overruling: (1) _Jones v. Diamond_, 636 F.2d 1364 (5th Cir. 1981) (en banc); and (2) _Copper Liquor Inc. v. Adolph Coors Co._, 684 F.2d 1087 (5th Cir. 1982), _modified on other grounds en banc_, 701 F.2d 542 (5th Cir. 1983), "and their progeny approving the taxing of excess expert witness' fees as costs under standards different from that here announced."
