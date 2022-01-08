@@ -16,6 +16,12 @@ The Sixth Circuit had an interesting take on this:
 
 _Speigner v. Jago_, [603 F.2d 1208](https://cite.case.law/f2d/603/1208/), 1212 n.4 (6th Cir. 1979).
 
+Though the Sixth Circuit appeared to change its tune only a few years later:
+
+> A panel of this Court cannot overrule the decision of another panel. The prior decision remains controlling authority unless an inconsistent decision of the United States Supreme Court requires modification of the decision or this Court sitting en banc overrules the prior decision.
+
+_Salmi v. Sec'y of Health & Human Servs._, [774 F.2d 685](https://cite.case.law/f2d/774/685/), 689 (6th Cir. 1985).
+
 In sum, an _en banc_ decision has been overruled by a subsequent _en banc_ court.
 
 ## Appendix - Additional _En Bancs_ Overruling _En Bancs_
