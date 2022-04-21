@@ -5,7 +5,6 @@ Volumes 65-128 are freely available from [govinfo](https://www.govinfo.gov/app/c
 
 ***
 
-
 # United States Treaties
 
 ****Charles I. Bevans, Treaties and Other International Agreements of the United States of America (1795-1949) (Bevans)****
